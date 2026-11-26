@@ -1,3 +1,57 @@
+@font-face {
+    font-family: 'PixelFont1'; 
+    src: url('Fonts/ka1.ttf') format('opentype'); 
+}
+
+@font-face {
+    font-family: 'CyberFont1'; 
+    src: url('Fonts/Cyberwave2000-Regular.otf') format('opentype'); 
+}
+
+/* 1. Target only the H1 inside your header */
+header h1 {
+    animation: squiggly-anim 0.5s linear infinite;
+    font-family: 'PixelFont1', sans-serif; 
+    color: #8799AF;
+    font-size: 3rem; /* Adjust this value up or down to change height. 1 rem roughly equals 16px (most of the time) */
+    width: 100%;  /* 2. Stretch it across the container width */
+    text-align: center; /* Helps push content to edges if applicable */
+    letter-spacing: 6px; /* Increase or decrease this to space out letters to fit the box */
+    margin: 20px;
+}
+
+/* 2. Squiggly Animation Keyframes */
+@keyframes squiggly-anim {
+    0% {
+        -webkit-filter: url("#squiggly-0");
+        filter: url("#squiggly-0");
+    }
+    25% {
+        -webkit-filter: url("#squiggly-1");
+        filter: url("#squiggly-1");
+    }
+    50% {
+        -webkit-filter: url("#squiggly-2");
+        filter: url("#squiggly-2");
+    }
+    75% {
+        -webkit-filter: url("#squiggly-3");
+        filter: url("#squiggly-3");
+    }
+    100% {
+        -webkit-filter: url("#squiggly-4");
+        filter: url("#squiggly-4");
+    }
+}
+
+/* 3. Hides the SVG filter definitions container */
+.svg-container {
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    position: absolute;
+}
+
 #container  {
     max-width: 1200px;
     margin: 50px auto;
@@ -11,7 +65,7 @@
         "footer footer footer";
     background-color: #E9EAEC;
     padding: 20px;
-    border: 3px solid #B8BBC2;
+    border: 2px solid #B8BBC2;
 }
 
 body {
@@ -24,7 +78,7 @@ body {
 
 header, #content, #left, main, #right, footer {
     background-color: #F8F8F8;
-    border: 3px solid #B8BBC2;
+    border: 2px solid #B8BBC2;
 }
 
 header {
