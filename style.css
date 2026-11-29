@@ -250,8 +250,10 @@ a:hover {
 
 #MikuSIT {
   position: absolute;
-  top: -175px;
-  right: 983px;
+  top: -175px; 
+  left: -30px; 
   width: 280px;
   display: block;
+  z-index: 10;
+  pointer-events: none;
 }
