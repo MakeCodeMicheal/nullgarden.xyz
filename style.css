@@ -68,6 +68,17 @@ header h1 {
     padding: 5px;
     line-height: 1;
     font-family: 'PixelFont2';
+    width: 80px;
+    text-align: center;
+}
+
+.web-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    padding: 2px 0 8px;
+    align-items: center;
 }
 
 #container  {
@@ -76,29 +87,30 @@ header h1 {
     display: grid;
     grid-gap: 20px;
     /* Sets up a header/footer spanning full width, and 3 columns for the content area */
-    grid-template-columns: 200px 1fr 200px;
+    grid-template-columns: 110px 1fr 200px;
     grid-template-areas: 
         "header header header"
         "left main right"
         "footer footer footer";
     background-color: #E9EAEC;
     padding: 20px;
-    border: 2px solid #B8BBC2;
+    border: 3px solid;
+    border-color: #F8F8F8 #B8BBC2 #9497a0 #F8F8F8;
+    box-shadow: 1px 1px 0 #21252b;
 }
 
 body {
-    background-image: url("Images/nullGardenBackG1.png"); 
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
+    background-image: url("Images/nullGardenBackANI1.gif"); 
+    background-repeat: repeat;
     background-attachment: fixed;
+    
 }
 
 header, #content, #left, main, #right, footer {
-    background-color: #F8F8F8;
-    border: 2px solid #B8BBC2;
     font-family: 'PixelFont2';
-    color: #343840;
+    border: 3px solid;
+    border-color: #F8F8F8 #B8BBC2 #9497a0 #F8F8F8;
+    box-shadow: 1px 1px 0 #21252b;
 }
 
 header {
@@ -153,7 +165,7 @@ a:hover {
 .masked-image {
     width: 200px;
     height: 210px;
-    margin: -45px 0 auto;
+    margin: -35px 0 auto;
 
     mask-image: url("Images/nullGardenMask1.png");
     mask-size: 105%;
@@ -166,4 +178,34 @@ a:hover {
     -webkit-mask-position: center;
 
     overflow: hidden;
+}
+
+.glitch-text {
+    display: inline-block;
+    animation: glitch-1 2s infinite linear;
+}
+
+@keyframes glitch-1 {
+    0%, 12%, 15%, 52%, 55%, 82%, 85%, 100% {
+        opacity: 1;
+        transform: scaleX(1) scaleY(1);
+    }
+
+    13% {
+        opacity: 0.8;
+        transform: scaleY(1.5);
+        color: #8799AF;
+    }
+
+    53% {
+        opacity: 0.8;
+        transform: scaleX(0.7);
+        color: #A34B4B;
+    }
+
+    83% {
+        opacity: 1;
+        transform: rotate(-3deg);
+        color: #8799AF;
+    }
 }
