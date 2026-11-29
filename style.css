@@ -107,8 +107,6 @@ header {
 }
 
 #content {
-    /* If using grid on the container, we can let the container handle the grid directly, 
-       or turn #content into a subgrid/flex container. Let's make #content contents span the middle row: */
     display: contents; 
 }
 
@@ -128,7 +126,6 @@ footer {
     grid-area: footer;
 }
 
-/* Hide scrollbar across browsers */
 html {
     scrollbar-width: none; /* Firefox */
 }
@@ -143,14 +140,12 @@ html::-webkit-scrollbar {
     color: #FFFFFF;
 }
 
-/* Links */
 a {
     text-decoration: none;
     color: #343840;
     transition: color 0.2s ease;
 }
 
-/* Link hover */
 a:hover {
     color: #8799AF;
 }
