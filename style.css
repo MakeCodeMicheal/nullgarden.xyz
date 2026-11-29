@@ -120,23 +120,28 @@ header {
 }
 
 #content {
-    display: contents; 
+    display: contents;
+    padding: 5px;
 }
 
 #left {
     grid-area: left;
+    padding: 5px;
 }
 
 main {
     grid-area: main;
+    padding: 5px;
 }
 
 #right {
     grid-area: right;
+    padding: 5px;
 }
 
 footer {
     grid-area: footer;
+    padding: 5px;
 }
 
 html {
@@ -166,7 +171,7 @@ a:hover {
 .masked-image {
     width: 200px;
     height: 210px;
-    margin: -35px 0 auto;
+    margin: -35px -8px auto;
 
     mask-image: url("Images/nullGardenMask1.png");
     mask-size: 105%;
@@ -221,6 +226,7 @@ a:hover {
     min-height: 25px;
     padding: 3px 6px;
     box-sizing: border-box;
+    background-color: #A9C8E8;
 }
 
 .window-controls{
@@ -234,7 +240,7 @@ a:hover {
     height: 19px;
     padding: 0;
     background-color: #E9EAEC;
-    border: 3px solid;
+    border: 2px solid;
     border-color: #F8F8F8 #B8BBC2 #9497a0 #F8F8F8;
     box-shadow: 1px 1px 0 #21252b;
     font-family: 'PixelFont2';
