@@ -140,6 +140,7 @@ main {
 }
 
 footer {
+    position: relative;
     grid-area: footer;
     padding: 5px;
 }
@@ -245,4 +246,12 @@ a:hover {
     box-shadow: 1px 1px 0 #21252b;
     font-family: 'PixelFont2';
     cursor: pointer;
+}
+
+#MikuSIT {
+  position: absolute;
+  top: -175px;
+  right: 983px;
+  width: 280px;
+  display: block;
 }
