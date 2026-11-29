@@ -8,6 +8,11 @@
     src: url('Fonts/Cyberwave2000-Regular.otf') format('opentype'); 
 }
 
+@font-face {
+    font-family: 'PixelFont2';
+    src: url(Fonts/ms-sans-serif.ttf) format('opentype');
+}
+
 /* 1. Target only the H1 inside your header */
 header h1 {
     animation: squiggly-anim 0.5s linear infinite;
@@ -52,6 +57,19 @@ header h1 {
     position: absolute;
 }
 
+.btn {
+    box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #fff, inset -2px -2px #343840,
+        inset 2px 0px #dfdfdf;
+    border-radius: 0px;
+    background: #c9c9c9;
+    display: inline-block;
+    width: auto;
+    text-decoration: none;
+    padding: 5px;
+    line-height: 1;
+    font-family: 'PixelFont2';
+}
+
 #container  {
     max-width: 1200px;
     margin: 50px auto;
@@ -79,6 +97,8 @@ body {
 header, #content, #left, main, #right, footer {
     background-color: #F8F8F8;
     border: 2px solid #B8BBC2;
+    font-family: 'PixelFont2';
+    color: #343840;
 }
 
 header {
@@ -133,4 +153,16 @@ a {
 /* Link hover */
 a:hover {
     color: #8799AF;
+}
+
+.masked-image {
+    width: 200px;
+    height: 210px;
+    object-fit: cover;
+    margin-top: -45px;
+
+    mask-image: url("Images/nullGardenMask1.png");
+    mask-size: 105%;
+    mask-repeat: no-repeat;
+    mask-position: center;
 }
