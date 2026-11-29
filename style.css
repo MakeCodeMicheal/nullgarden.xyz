@@ -83,10 +83,10 @@ header h1 {
 
 #container  {
     max-width: 1200px;
-    margin: 50px auto;
+    margin: 0 auto 50px;
+    box-sizing: border-box;
     display: grid;
     grid-gap: 20px;
-    /* Sets up a header/footer spanning full width, and 3 columns for the content area */
     grid-template-columns: 110px 1fr 200px;
     grid-template-areas: 
         "header header header"
@@ -106,8 +106,9 @@ body {
     
 }
 
-header, #content, #left, main, #right, footer {
+header, #content, #left, main, #right, footer, .window-bar {
     font-family: 'PixelFont2';
+    background-color: #E9EAEC;
     border: 3px solid;
     border-color: #F8F8F8 #B8BBC2 #9497a0 #F8F8F8;
     box-shadow: 1px 1px 0 #21252b;
@@ -208,4 +209,34 @@ a:hover {
         transform: rotate(-3deg);
         color: #8799AF;
     }
+}
+
+.window-bar {
+    max-width: 1200px;
+    box-sizing: border-box;
+    margin: 50px auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 25px;
+    padding: 3px 6px;
+    box-sizing: border-box;
+}
+
+.window-controls{
+    display: flex;
+    gap: 3px;
+    padding: 0px;
+}
+
+.window-controls button{
+    width: 20px;
+    height: 19px;
+    padding: 0;
+    background-color: #E9EAEC;
+    border: 3px solid;
+    border-color: #F8F8F8 #B8BBC2 #9497a0 #F8F8F8;
+    box-shadow: 1px 1px 0 #21252b;
+    font-family: 'PixelFont2';
+    cursor: pointer;
 }
