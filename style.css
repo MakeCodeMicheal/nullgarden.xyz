@@ -153,9 +153,7 @@ a:hover {
 .masked-image {
     width: 200px;
     height: 210px;
-    object-fit: cover;
-    margin: 0 auto;
-    margin-top: -45px;
+    margin: -45px 0 auto;
 
     mask-image: url("Images/nullGardenMask1.png");
     mask-size: 105%;
