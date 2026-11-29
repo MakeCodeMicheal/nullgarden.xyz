@@ -1,16 +1,16 @@
 @font-face {
-    font-family: 'PixelFont1'; 
-    src: url('Fonts/ka1.ttf') format('opentype'); 
+    font-family: 'PixelFont1';
+    src: url('Fonts/ka1.ttf') format('truetype');
 }
 
 @font-face {
-    font-family: 'CyberFont1'; 
-    src: url('Fonts/Cyberwave2000-Regular.otf') format('opentype'); 
+    font-family: 'CyberFont1';
+    src: url('Fonts/Cyberwave2000-Regular.otf') format('opentype');
 }
 
 @font-face {
     font-family: 'PixelFont2';
-    src: url(Fonts/ms-sans-serif.ttf) format('opentype');
+    src: url('Fonts/ms-sans-serif.ttf') format('truetype');
 }
 
 /* 1. Target only the H1 inside your header */
@@ -154,10 +154,18 @@ a:hover {
     width: 200px;
     height: 210px;
     object-fit: cover;
+    margin: 0 auto;
     margin-top: -45px;
 
     mask-image: url("Images/nullGardenMask1.png");
     mask-size: 105%;
     mask-repeat: no-repeat;
     mask-position: center;
+
+    -webkit-mask-image: url("Images/nullGardenMask1.png");
+    -webkit-mask-size: 105%;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+
+    overflow: hidden;
 }
